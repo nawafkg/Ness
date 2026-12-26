@@ -1,0 +1,8 @@
+.env
+.venv/
+.models/
+evals/.data/
+evals/results/
+__pycache__/
+*.pyc
+.DS_Store
